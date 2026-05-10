@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. / Dra. Odontólogo(a) - Enlaces</title>
+    <!-- Tailwind CSS desde CDN para estilos rápidos y modernos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración personalizada de Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Paleta basada en blanco y tonos azules/grises para odontología
+                        dentalBlue: '#0ea5e9', // Un azul médico/confiable
+                        dentalBlueDark: '#0284c7',
+                        bgWhite: '#ffffff',
+                        offWhite: '#f8fafc',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'], // Fuente limpia y legible
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Fuente Inter de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Iconos de Phosphor (Ligeros y modernos) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <style>
+        /* Estilos personalizados adicionales */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Fondo ligeramente gris para resaltar el blanco */
+            /* Patrón sutil para dar textura sin quitar el protagonismo al blanco */
+            background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 10px 40px -10px rgba(0,0,0,0.08);
+        }
+
+        .link-button {
+            transition: all 0.3s ease;
+        }
+        
+        .link-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-color: #0ea5e9;
+        }
+
+        /* Animación suave al cargar la página */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-fade-in {
+            animation: fadeInDown 0.6s ease-out forwards;
+        }
+        
+        /* Retrasos para los botones (Efecto cascada) */
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        .delay-400 { animation-delay: 400ms; }
+    </style>
+</head>
+
+<body class="min-h-screen flex items-center justify-center p-4 sm:p-8 text-slate-800">
+
+    <!-- Contenedor principal estilo "tarjeta" -->
+    <div class="glass-card w-full max-w-md rounded-3xl p-8 sm:p-10 animate-fade-in flex flex-col items-center text-center">
+        
+        <!-- Imagen de Perfil -->
+        <div class="relative w-32 h-32 mb-6">
+            <!-- Borde decorativo exterior -->
+            <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-dentalBlue to-teal-200 animate-pulse opacity-50 blur-md"></div>
+            <!-- Borde interior blanco y la imagen -->
+            <div class="relative w-full h-full rounded-full border-4 border-white shadow-lg overflow-hidden bg-white">
+                <img src="https://i.postimg.cc/zX127FVL/Foto-perfil-(1).jpg" 
+                     alt="Foto de perfil de Clínica Dentalviamet" 
+                     class="w-full h-full object-cover"
+                     onerror="this.src='https://placehold.co/300x300/e2e8f0/64748b?text=Foto+Perfil'">
+            </div>
+            <!-- Pequeño icono flotante decorativo -->
+            <div class="absolute bottom-0 right-0 bg-white p-2 rounded-full shadow-md border border-slate-100">
+                <i class="ph-fill ph-tooth text-dentalBlue text-xl"></i>
+            </div>
+        </div>
+
+        <!-- Información de contacto -->
+        <h1 class="text-2xl font-bold text-slate-900 mb-1">Clínica Odontológica Dentalviamet</h1>
+        <p class="text-sm font-medium text-dentalBlue tracking-wide uppercase mb-8">Odontología Integral & Estética</p>
+
+        <div class="w-full flex flex-col gap-4">
+
+            <!-- Botón 1 -->
+            <a href="#" class="block w-full rounded-2xl overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-dentalBlue/20 animate-fade-in delay-100" style="opacity: 0;">
+                <img src="https://i.postimg.cc/L5w53W6W/Copia-de-Odontologo-(1).png" alt="Botón Odontología 1" class="w-full h-auto object-cover">
+            </a>
+
+            <!-- Botón 2 -->
+            <a href="#" class="block w-full rounded-2xl overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-dentalBlue/20 animate-fade-in delay-200" style="opacity: 0;">
+                <img src="https://i.postimg.cc/sxhssgsY/Copia-de-Odontologo-(2).png" alt="Botón Odontología 2" class="w-full h-auto object-cover">
+            </a>
+
+            <!-- Botón 3 -->
+            <a href="#" class="block w-full rounded-2xl overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-dentalBlue/20 animate-fade-in delay-300" style="opacity: 0;">
+                <img src="https://i.postimg.cc/6p9qLC9W/Copia-de-Odontologo-(3).png" alt="Botón Odontología 3" class="w-full h-auto object-cover">
+            </a>
+
+            <!-- Botón 4 -->
+            <a href="#" class="block w-full rounded-2xl overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-dentalBlue/20 animate-fade-in delay-400" style="opacity: 0;">
+                <img src="https://i.postimg.cc/d0hq4BgK/Copia-de-Odontologo-(4).png" alt="Botón Odontología 4" class="w-full h-auto object-cover">
+            </a>
+
+        </div>
+
+        <!-- Redes Sociales Menores -->
+        <div class="mt-8 flex gap-4 opacity-0 animate-fade-in" style="animation-delay: 600ms; animation-fill-mode: forwards;">
+            <a href="#" class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:text-dentalBlue hover:bg-white hover:shadow-md transition-all border border-slate-200" aria-label="Instagram">
+                <i class="ph ph-instagram-logo text-xl"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:text-dentalBlue hover:bg-white hover:shadow-md transition-all border border-slate-200" aria-label="Facebook">
+                <i class="ph ph-facebook-logo text-xl"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:text-dentalBlue hover:bg-white hover:shadow-md transition-all border border-slate-200" aria-label="TikTok">
+                <i class="ph ph-tiktok-logo text-xl"></i>
+            </a>
+        </div>
+        
+        <!-- Logo o marca de agua sutil abajo -->
+        <div class="mt-8 text-xs text-slate-400 font-medium">
+            <i class="ph-fill ph-tooth mr-1"></i> Clínica Dental
+        </div>
+
+    </div>
+
+</body>
+</html>
